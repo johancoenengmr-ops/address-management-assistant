@@ -1,0 +1,2 @@
+# No third-party dependencies are required.
+# The application uses only the Python standard library (sqlite3, dataclasses, contextlib, typing).
